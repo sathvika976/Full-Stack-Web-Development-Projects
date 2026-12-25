@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My To-Do List</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>My To-Do List</h1>
+            <p>Organize your day, one task at a time!</p>
+        </header>
+
+        <!-- Add Task Form -->
+        <form id="form">
+            <input
+                type="text"
+                id="text"
+                placeholder="Enter a new task..."
+                autocomplete="off"
+            >
+
+            <button type="submit">Add Task</button>
+        </form>
+
+        <!-- Task Counter -->
+        <p id="count">0 tasks left</p>
+
+        <!-- Filters -->
+        <div class="filters">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="active">Active</button>
+            <button class="filter" data-filter="done">Done</button>
+        </div>
+
+        <!-- Task List -->
+        <ul id="list"></ul>
+
+        <!-- Clear Completed -->
+        <button id="clear">Clear Completed</button>
+
+    </div>
+
+</body>
+</html>

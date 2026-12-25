@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MyPortfolio</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Home Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h3>Hello, I'm</h3>
+                <h1>Your Name</h1>
+                <h2>Full Stack Web Developer</h2>
+
+                <p>
+                    I create responsive websites and web applications
+                    using modern technologies.
+                </p>
+
+                <a href="#contact" class="btn">Hire Me</a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2>About Me</h2>
+
+            <p>
+                I am a passionate computer science student interested
+                in web development and programming. I enjoy creating
+                websites and learning new technologies.
+            </p>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2>My Skills</h2>
+
+            <div class="skills-container">
+                <div class="skill-card">HTML5</div>
+                <div class="skill-card">CSS3</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">Python</div>
+                <div class="skill-card">Flask</div>
+                <div class="skill-card">SQLite</div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <h2>Education</h2>
+
+            <div class="project-card">
+                <h3>Bachelor's Degree</h3>
+                <p>Computer Science and Engineering</p>
+                <p>Your College Name</p>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2>My Projects</h2>
+
+            <div class="projects-container">
+
+                <div class="project-card">
+                    <h3>Personal Portfolio</h3>
+                    <p>
+                        A responsive portfolio website built using
+                        HTML, CSS, JavaScript and Flask.
+                    </p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Expense Tracker</h3>
+                    <p>
+                        A Python application to manage and track
+                        daily expenses.
+                    </p>
+                </div>
+
+                <div class="project-card">
+                    <h3>Weather Application</h3>
+                    <p>
+                        A web application that displays weather
+                        information using an API.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2>Contact Me</h2>
+
+            {% with messages = get_flashed_messages(with_categories=true) %}
+                {% if messages %}
+                    {% for category, message in messages %}
+                        <p class="alert {{ category }}">{{ message }}</p>
+                    {% endfor %}
+                {% endif %}
+            {% endwith %}
+
+            <form action="/contact" method="POST">
+
+                <input type="text"
+                       name="name"
+                       placeholder="Enter Your Name"
+                       required>
+
+                <input type="email"
+                       name="email"
+                       placeholder="Enter Your Email"
+                       required>
+
+                <textarea name="message"
+                          placeholder="Enter Your Message"
+                          required></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+            </form>
+
+            <div class="social-links">
+                <a href="https://github.com/" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+                <a href="mailto:yourmail@example.com">Email</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 My Portfolio | All Rights Reserved</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

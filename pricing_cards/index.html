@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SaaS Pricing Plans</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Choose Your Plan</h1>
+        <p>Simple pricing for everyone. Select the best plan for you.</p>
+    </header>
+
+    <main>
+
+        <!-- Billing Toggle -->
+        <section class="billing">
+
+            <span>Monthly</span>
+
+            <label class="switch">
+                <input type="checkbox" id="billingToggle">
+                <span class="slider"></span>
+            </label>
+
+            <span>Yearly</span>
+            <span class="discount">Save 20%</span>
+
+        </section>
+
+        <!-- Pricing Cards -->
+        <section class="pricing-container">
+
+            <!-- Basic Plan -->
+            <div class="card">
+
+                <h2>Basic</h2>
+
+                <p class="description">
+                    Perfect for beginners.
+                </p>
+
+                <div class="price">
+                    <span class="currency">$</span>
+                    <span class="amount" data-monthly="0" data-yearly="0">0</span>
+                    <span class="period">/month</span>
+                </div>
+
+                <ul>
+                    <li>✔ 5 Projects</li>
+                    <li>✔ Basic Support</li>
+                    <li>✔ 5 GB Storage</li>
+                    <li>✔ Basic Features</li>
+                </ul>
+
+                <button class="choose-btn">
+                    Get Started
+                </button>
+
+            </div>
+
+            <!-- Pro Plan -->
+            <div class="card popular">
+
+                <div class="badge">POPULAR</div>
+
+                <h2>Pro</h2>
+
+                <p class="description">
+                    Perfect for professionals.
+                </p>
+
+                <div class="price">
+                    <span class="currency">$</span>
+                    <span class="amount" data-monthly="19" data-yearly="15">19</span>
+                    <span class="period">/month</span>
+                </div>
+
+                <ul>
+                    <li>✔ Unlimited Projects</li>
+                    <li>✔ Priority Support</li>
+                    <li>✔ 50 GB Storage</li>
+                    <li>✔ Advanced Features</li>
+                </ul>
+
+                <button class="choose-btn">
+                    Choose Pro
+                </button>
+
+            </div>
+
+            <!-- Premium Plan -->
+            <div class="card premium">
+
+                <div class="badge">BEST VALUE</div>
+
+                <h2>Premium</h2>
+
+                <p class="description">
+                    Perfect for businesses.
+                </p>
+
+                <div class="price">
+                    <span class="currency">$</span>
+                    <span class="amount" data-monthly="49" data-yearly="39">49</span>
+                    <span class="period">/month</span>
+                </div>
+
+                <ul>
+                    <li>✔ Unlimited Projects</li>
+                    <li>✔ 24/7 Support</li>
+                    <li>✔ Unlimited Storage</li>
+                    <li>✔ All Premium Features</li>
+                </ul>
+
+                <button class="choose-btn">
+                    Choose Premium
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 SaaS Pricing Plans. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
